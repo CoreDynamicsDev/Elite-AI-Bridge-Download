@@ -8,7 +8,11 @@
 
 Elite AI Bridge puts live ship information and flight controls into a retro command-deck interface. Use its tools without AI, or optionally add a voice-controlled AI co-pilot using your own OpenAI API key.
 
-![Elite AI Bridge 2.0.7 Flight Deck](screenshots/flight-deck-2.0.7.jpg)
+![Elite AI Bridge 2.0.8 Flight Deck](screenshots/flight-deck-2.0.8.jpg)
+
+![The Patches page: supporter and achievement patches](screenshots/patches-2.0.8.jpg)
+
+![The Missions page](screenshots/missions-2.0.8.jpg)
 
 ![The Trade page in Autumn](screenshots/trade-autumn-2.0.6.jpg)
 
@@ -38,16 +42,18 @@ For the in-game overlay, use Elite Dangerous in **Borderless** or **Windowed** m
 - **Trade:** route searches with landing pad and space-station filters, trade loops and a trip ledger.
 - **Navigation:** live route progress, fuel stars and bookmarks.
 - **Colonization:** construction progress, remaining deliveries and supply locations.
+- **Missions:** every active mission soonest first, what it needs, where and how far, with spoken warnings before one runs out.
 - **Commander:** ranks, career statistics, session totals and additional commander statistics.
+- **Patches:** achievement patches you earn by flying, and supporter patches; wear one on the header.
 - **Mining:** prospector verdicts and callouts, your haul and where to sell it, rings and hotspots near you, and surface mining in the Rhino with raw materials.
 - **Engineering:** engineered modules on your ship and in storage, your engineers, and manufactured and encoded materials.
 - **In-game overlay:** optional on-screen flight interface for borderless/windowed gameplay.
 - **Ship voice:** locally generated callouts and spoken alerts.
 - **Setup wizard and guided tours:** first-run setup and explanations of each module.
-- **Screen colours and holidays:** ten screen colours, and seasonal decorations through the year.
+- **Screen colours and holidays:** ten screen colours, and seasonal decorations through the year (off by default).
 - **Optional AI co-pilot:** push-to-talk AI features using an API key you supply.
 
-**Latest: 2.0.7.** Setup now picks a Python version the Bridge supports, 10 digit trip earnings, an EMAIL US key for bugs and ideas, and the first-time setup log in the support file. 2.0.6 added Trade landing pad and space-station filters, ten screen colours and holiday decorations.
+**Latest: 2.0.8.** A Missions page, a Patches page with 28 achievement patches to earn and supporter patches, a grouped module column, journals found in a moved Saved Games folder, Auto Dock and controller fixes, and holidays off by default. 2.0.7 made setup pick a Python version the Bridge supports.
 
 Version 2.0 introduces a redesigned interface and setup experience. See the [full changelog in the source repository](https://github.com/CoreDynamicsDev/Elite-AI-Bridge/blob/main/CHANGELOG.md).
 
