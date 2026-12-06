@@ -53,7 +53,7 @@ For the in-game overlay, use Elite Dangerous in **Borderless** or **Windowed** m
 - **Screen colours and holidays:** ten screen colours, and seasonal decorations through the year (off by default).
 - **Optional AI co-pilot:** push-to-talk AI features using an API key you supply.
 
-**Latest: 2.0.8.** A Missions page, a Patches page with 28 achievement patches to earn and supporter patches, a grouped module column, journals found in a moved Saved Games folder, Auto Dock and controller fixes, and holidays off by default. 2.0.7 made setup pick a Python version the Bridge supports.
+**Latest: 2.0.9.** Auto Launch and Dock back out of maps and panels first and wait longer for the game, a BOOST key on the Flight Deck in space (Supercruise Overcharge in supercruise), after-dock automation keeps working when the PC clock is off, a calmer key profile check, and an FSD charge ring without a fake countdown. 2.0.8 added the Missions and Patches pages.
 
 Version 2.0 introduces a redesigned interface and setup experience. See the [full changelog in the source repository](https://github.com/CoreDynamicsDev/Elite-AI-Bridge/blob/main/CHANGELOG.md).
 
