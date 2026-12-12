@@ -8,6 +8,8 @@
 
 Elite AI Bridge puts live ship information and flight controls into a retro command-deck interface. Use its tools without AI, or optionally add a voice-controlled AI co-pilot using your own OpenAI API key.
 
+![Elite AI Bridge 2.1.0: Any Screen](screenshots/release-2.1.0.jpg)
+
 ![Elite AI Bridge 2.0.8 Flight Deck](screenshots/flight-deck-2.0.8.jpg)
 
 ![The Patches page: supporter and achievement patches](screenshots/patches-2.0.8.jpg)
@@ -41,19 +43,20 @@ For the in-game overlay, use Elite Dangerous in **Borderless** or **Windowed** m
 - **Combat:** target information, fighter and wing controls, and resource extraction site discovery for bounty hunting.
 - **Trade:** route searches with landing pad and space-station filters, trade loops and a trip ledger.
 - **Navigation:** live route progress, fuel stars and bookmarks.
-- **Colonization:** construction progress, remaining deliveries and supply locations.
+- **Colonization:** construction progress, remaining deliveries and supply locations, with the kind of place and body, last-load amounts, and loads, trips and pace called out by voice.
 - **Missions:** every active mission soonest first, what it needs, where and how far, with spoken warnings before one runs out.
 - **Commander:** ranks, career statistics, session totals and additional commander statistics.
 - **Patches:** achievement patches you earn by flying, and supporter patches; wear one on the header.
 - **Mining:** prospector verdicts and callouts, your haul and where to sell it, rings and hotspots near you, and surface mining in the Rhino with raw materials.
 - **Engineering:** engineered modules on your ship and in storage, your engineers, and manufactured and encoded materials.
+- **Any Screen:** the command deck on a tablet, phone or second PC on your home network, right in its web browser. Pair once with a code or QR code; off until you turn it on.
 - **In-game overlay:** optional on-screen flight interface for borderless/windowed gameplay.
 - **Ship voice:** locally generated callouts and spoken alerts.
 - **Setup wizard and guided tours:** first-run setup and explanations of each module.
 - **Screen colours and holidays:** ten screen colours, and seasonal decorations through the year (off by default).
 - **Optional AI co-pilot:** push-to-talk AI features using an API key you supply.
 
-**Latest: 2.0.9.** Auto Launch and Dock back out of maps and panels first and wait longer for the game, a BOOST key on the Flight Deck in space (Supercruise Overcharge in supercruise), after-dock automation keeps working when the PC clock is off, a calmer key profile check, and an FSD charge ring without a fake countdown. 2.0.8 added the Missions and Patches pages.
+**Latest: 2.1.0.** ANY SCREEN puts the command deck on a tablet, phone or second PC on your home network. Colony hauling shows where you buy and which body it's on, warns when the last load is smaller than your hold, and calls out loads, trips and pace. Stop and Search callouts for Elite's Law and Disorder update, a fix for route plots freezing the deck keys, and bigger, readable tabs. 2.0.9 added the Flight Deck BOOST key and steadier Dock and Launch.
 
 Version 2.0 introduces a redesigned interface and setup experience. See the [full changelog in the source repository](https://github.com/CoreDynamicsDev/Elite-AI-Bridge/blob/main/CHANGELOG.md).
 
