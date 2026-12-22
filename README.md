@@ -8,6 +8,8 @@
 
 Elite AI Bridge puts live ship information and flight controls into a retro command-deck interface. Use its tools without AI, or optionally add a voice-controlled AI co-pilot using your own OpenAI API key.
 
+![Elite AI Bridge 2.1.2: backup market data](screenshots/release-2.1.2.jpg)
+
 ![Elite AI Bridge 2.1.1: bigger, easier to read text](screenshots/release-2.1.1.jpg)
 
 ![Elite AI Bridge 2.1.0: Any Screen](screenshots/release-2.1.0.jpg)
@@ -61,7 +63,7 @@ For the in-game overlay, use Elite Dangerous in **Borderless** or **Windowed** m
 - **Screen colours and holidays:** ten screen colours, and seasonal decorations through the year (off by default).
 - **Optional AI co-pilot:** push-to-talk AI features using an API key you supply.
 
-**Latest: 2.1.1.** Bigger, easier to read text on every page, ten new ship voices, a Colony NEXT STEP screen with a DELIVER key and a wrong-cargo warning, AUTO HONK, bHaptics TactSuit vests on a new Setup > DEVICES page, and earnings per hour on the Debrief. 2.1.0 added ANY SCREEN, which puts the command deck on a tablet, phone or second PC on your home network. Colony hauling shows where you buy and which body it's on, warns when the last load is smaller than your hold, and calls out loads, trips and pace. Stop and Search callouts for Elite's Law and Disorder update, a fix for route plots freezing the deck keys, and bigger, readable tabs.
+**Latest: 2.1.2.** Backup market data: when Ardent and EDData are down, Find Routes, Colony FIND SUPPLY and every other market search ask Spansh instead, and if every online service is down the Bridge answers from markets it has heard on EDDN. The saved market file now trims old prices, supporters get a 2027 badge, and the Trade page text is bigger. 2.1.1 brought bigger, easier to read text on every page, ten new ship voices, a Colony NEXT STEP screen with a DELIVER key and a wrong-cargo warning, AUTO HONK, bHaptics TactSuit vests on a new Setup > DEVICES page, and earnings per hour on the Debrief. 2.1.0 added ANY SCREEN, which puts the command deck on a tablet, phone or second PC on your home network. Colony hauling shows where you buy and which body it's on, warns when the last load is smaller than your hold, and calls out loads, trips and pace. Stop and Search callouts for Elite's Law and Disorder update, a fix for route plots freezing the deck keys, and bigger, readable tabs.
 
 Version 2.0 introduces a redesigned interface and setup experience. See the [full changelog in the source repository](https://github.com/CoreDynamicsDev/Elite-AI-Bridge/blob/main/CHANGELOG.md).
 
