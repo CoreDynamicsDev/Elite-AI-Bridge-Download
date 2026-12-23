@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/CoreDynamicsDev/Elite-AI-Bridge/main/branding/Elite_AI_Bridge_Icon.png" alt="Elite AI Bridge icon" width="128">
 </p>
 
-# Elite AI Bridge 2.0
+# Elite AI Bridge
 
 **A free Windows companion app for Elite Dangerous.**
 
